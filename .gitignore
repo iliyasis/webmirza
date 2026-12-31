@@ -1,0 +1,21 @@
+# Local / private files
+/app/config.php
+/app/installed.lock
+/app/storage/logs/*
+/app/storage/sessions/*
+!/app/storage/logs/.gitkeep
+!/app/storage/sessions/.gitkeep
+
+# User uploads (keep the protective .htaccess and placeholder)
+/public/uploads/*
+!/public/uploads/.htaccess
+!/public/uploads/index.html
+
+# Local tooling
+/node_modules/
+/.env
+/.idea/
+/.vscode/
+*.log
+.DS_Store
+Thumbs.db

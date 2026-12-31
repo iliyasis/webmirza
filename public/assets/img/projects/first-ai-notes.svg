@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="First AI Notes cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#222c4b"/><stop offset=".55" stop-color="#343c6e"/><stop offset="1" stop-color="#5d4b8c"/></linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffdf7"/><stop offset="1" stop-color="#ffeed2"/></linearGradient>
+    <radialGradient id="neb" cx=".5" cy=".5" r=".5"><stop stop-color="#9f8bff" stop-opacity=".55"/><stop offset="1" stop-color="#9f8bff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="neb2" cx=".5" cy=".5" r=".5"><stop stop-color="#ffb27a" stop-opacity=".5"/><stop offset="1" stop-color="#ffb27a" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#0b0f24" flood-opacity=".45"/></filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="210" cy="180" r="250" fill="url(#neb)"/>
+  <circle cx="640" cy="430" r="260" fill="url(#neb2)"/>
+  <g fill="#fff">
+    <circle cx="90" cy="90" r="2.5" opacity=".8"/><circle cx="180" cy="60" r="2" opacity=".6"/><circle cx="300" cy="120" r="2.5" opacity=".7"/>
+    <circle cx="650" cy="80" r="3" opacity=".8"/><circle cx="730" cy="170" r="2" opacity=".6"/><circle cx="570" cy="54" r="2" opacity=".5"/>
+    <circle cx="100" cy="420" r="2.5" opacity=".7"/><circle cx="720" cy="330" r="2" opacity=".5"/><circle cx="460" cy="72" r="2" opacity=".6"/>
+    <path d="M680 110l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="#ffe6a8" opacity=".9"/>
+    <path d="M120 280l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="#ffe6a8" opacity=".8"/>
+  </g>
+  <!-- neural constellation -->
+  <g fill="none" stroke="#b9a8ff" stroke-width="2.5" opacity=".65">
+    <path d="M580 200 640 150 700 210 650 270 580 250 640 150M640 150l0 0"/>
+    <path d="M580 200 650 270M700 210 650 270M700 210 640 150M580 250 580 200M580 250 650 270"/>
+    <path d="M580 200 500 170M580 250 490 290M700 210 750 260"/>
+  </g>
+  <g fill="#c7b8ff" filter="url(#glow)">
+    <circle cx="580" cy="200" r="9"/><circle cx="640" cy="150" r="11"/><circle cx="700" cy="210" r="8"/><circle cx="650" cy="270" r="10"/><circle cx="580" cy="250" r="7"/>
+    <circle cx="500" cy="170" r="5"/><circle cx="490" cy="290" r="5"/><circle cx="750" cy="260" r="6"/>
+  </g>
+  <!-- notebook -->
+  <g filter="url(#sh)">
+    <g transform="translate(150 120) rotate(-7)">
+      <rect x="14" y="10" width="320" height="410" rx="28" fill="#3a315f"/>
+      <rect width="320" height="410" rx="28" fill="url(#page)"/>
+      <rect x="0" y="0" width="46" height="410" rx="24" fill="#e8795a"/>
+      <g fill="#fff6ea" opacity=".8"><circle cx="23" cy="70" r="6"/><circle cx="23" cy="150" r="6"/><circle cx="23" cy="230" r="6"/><circle cx="23" cy="310" r="6"/><circle cx="23" cy="390" r="6"/></g>
+      <!-- hand-drawn neural net -->
+      <g fill="none" stroke="#5a4f86" stroke-width="4" stroke-linecap="round">
+        <path d="M96 150 160 116 224 150 288 116M96 150 160 190 224 150 288 190M96 150 96 220 160 190 224 230 288 190M160 116 160 190 160 250M224 150 224 230 224 260M96 220 160 250 224 230 288 250M160 250 160 300 224 260 288 300"/>
+      </g>
+      <g fill="#e8795a"><circle cx="96" cy="150" r="9"/><circle cx="160" cy="190" r="9"/><circle cx="224" cy="230" r="9"/><circle cx="288" cy="300" r="9"/></g>
+      <g fill="#3f7f86"><circle cx="160" cy="116" r="9"/><circle cx="224" cy="150" r="9"/><circle cx="96" cy="220" r="9"/><circle cx="224" cy="260" r="9"/></g>
+      <g fill="#e9b24b"><circle cx="288" cy="116" r="9"/><circle cx="160" cy="250" r="9"/><circle cx="288" cy="190" r="9"/><circle cx="160" cy="300" r="9"/></g>
+      <!-- text lines -->
+      <rect x="96" y="346" width="164" height="11" rx="5.5" fill="#54476d" opacity=".55"/>
+      <rect x="96" y="370" width="118" height="9" rx="4.5" fill="#54476d" opacity=".3"/>
+      <!-- bookmark -->
+      <path d="M240 0h34v80l-17-14-17 14z" fill="#7c6bd6"/>
+    </g>
+  </g>
+  <!-- pencil -->
+  <g transform="translate(508 396) rotate(34)" filter="url(#sh)">
+    <rect x="0" y="0" width="22" height="138" rx="4" fill="#f0b74d"/>
+    <rect x="0" y="0" width="22" height="26" rx="4" fill="#e8795a"/>
+    <path d="M0 138l11 26 11-26z" fill="#f6ddb8"/>
+    <path d="M7 156l4 8 4-8z" fill="#3a315f"/>
+  </g>
+</svg>

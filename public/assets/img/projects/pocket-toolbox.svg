@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Pocket Toolbox cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe7b8"/><stop offset=".55" stop-color="#ffd3b5"/><stop offset="1" stop-color="#f4b6c2"/></linearGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#704434" flood-opacity=".2"/></filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="700" cy="80" r="170" fill="#fff" opacity=".2"/>
+  <circle cx="90" cy="560" r="200" fill="#fff" opacity=".16"/>
+  <g fill="#fff" opacity=".7"><circle cx="120" cy="110" r="5"/><circle cx="680" cy="470" r="6"/><circle cx="620" cy="120" r="4"/><circle cx="200" cy="490" r="4"/></g>
+  <ellipse cx="400" cy="548" rx="260" ry="24" fill="#6a3f46" opacity=".14"/>
+  <g filter="url(#sh)">
+    <!-- palette tile -->
+    <g transform="translate(104 110) rotate(-5)">
+      <rect width="270" height="190" rx="32" fill="#fffdf8"/>
+      <rect x="26" y="26" width="96" height="14" rx="7" fill="#4a3f4f" opacity=".65"/>
+      <circle cx="56" cy="86" r="25" fill="#e8795a"/><circle cx="116" cy="86" r="25" fill="#f0b74d"/><circle cx="176" cy="86" r="25" fill="#3f7f86"/>
+      <circle cx="56" cy="146" r="25" fill="#7c6bd6"/><circle cx="116" cy="146" r="25" fill="#8fbd7a"/><circle cx="176" cy="146" r="25" fill="#f29bb0"/>
+      <circle cx="224" cy="60" r="10" fill="#4a3f4f" opacity=".18"/>
+    </g>
+    <!-- timer tile -->
+    <g transform="translate(420 88) rotate(6)">
+      <rect width="270" height="190" rx="32" fill="#fffdf8"/>
+      <circle cx="135" cy="100" r="62" fill="none" stroke="#f0e6d8" stroke-width="16"/>
+      <path d="M135 38a62 62 0 0 1 54 92" fill="none" stroke="#e8795a" stroke-width="16" stroke-linecap="round"/>
+      <path d="M135 68v34l22 16" fill="none" stroke="#4a3f4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="116" y="16" width="38" height="14" rx="7" fill="#4a3f4f" opacity=".7"/>
+    </g>
+    <!-- code tile -->
+    <g transform="translate(150 330) rotate(3)">
+      <rect width="330" height="170" rx="32" fill="#27314d"/>
+      <circle cx="34" cy="32" r="7" fill="#e8795a"/><circle cx="56" cy="32" r="7" fill="#f0b74d"/><circle cx="78" cy="32" r="7" fill="#66b3a1"/>
+      <rect x="34" y="66" width="76" height="12" rx="6" fill="#8d9bd0"/>
+      <rect x="118" y="66" width="130" height="12" rx="6" fill="#ffd27a"/>
+      <rect x="54" y="94" width="170" height="12" rx="6" fill="#66c2cc"/>
+      <rect x="54" y="122" width="104" height="12" rx="6" fill="#f2958a"/>
+      <rect x="166" y="122" width="58" height="12" rx="6" fill="#8d9bd0"/>
+    </g>
+    <!-- JSON quick tool -->
+    <g transform="translate(520 310) rotate(-6)">
+      <rect width="180" height="180" rx="32" fill="#fffdf8"/>
+      <path d="M62 46c-22 0-14 24-26 32-12 8-14 12-14 16s2 8 14 16c12 8 4 32 26 32M118 46c22 0 14 24 26 32 12 8 14 12 14 16s-2 8-14 16c-12 8-4 32-26 32M92 70l-8 50" fill="none" stroke="#3f7f86" stroke-width="10" stroke-linecap="round"/>
+    </g>
+    <!-- toggle tile -->
+    <g transform="translate(492 512) rotate(4)">
+      <rect width="200" height="54" rx="27" fill="#fffdf8"/>
+      <rect x="16" y="11" width="88" height="32" rx="16" fill="#f0b74d"/>
+      <circle cx="88" cy="27" r="11" fill="#fffdf8"/>
+    </g>
+  </g>
+  <g fill="#fff" opacity=".9">
+    <path d="M676 242l6 17 17 6-17 6-6 17-6-17-17-6 17-6z"/>
+    <path d="M88 360l5 14 14 5-14 5-5 14-5-14-14-5 14-5z"/>
+  </g>
+</svg>
